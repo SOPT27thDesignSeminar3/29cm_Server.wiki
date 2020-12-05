@@ -18,6 +18,7 @@
 EC2 접속 -> `ssh -i <pem_key>.pem ubuntu@54.180.59.182` <br>
 프로젝트로 이동 -> `cd 29cm_server` <br>
 마스터 브랜치 pull -> `git pull origin master` <br>
+npm 모듈 설치한 게 있다면 -> `npm install` <br>
 pm2에서 실행되는 서버 확인 -> `pm2 list` <br>
 list에서 `29cm` restart -> `pm2 restart 29cm` <br> <br>
 
